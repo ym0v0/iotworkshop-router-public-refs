@@ -5,3 +5,4 @@ This repository contains intentionally minimal public vulnerability references f
 ## Advisories
 
 - [Disk Upload Allowlist Raw Prefix Match Permits Writes Outside Approved Roots in iotworkshop EG46](github_public_refs/iotworkshop/eg46/2026.12.24-iotworkshop-eg46-disk-upload-allowlist-prefix-match.md)
+- [Multipart Boundary Stack-Based Buffer Overflow in iotworkshop EG46 Upgrade CGI](github_public_refs/iotworkshop/eg46/2026.12.24-iotworkshop-eg46-multipart-boundary-stack-overflow.md)
