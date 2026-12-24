@@ -1,0 +1,7 @@
+# iotworkshop Router Vulnerability Public References
+
+This repository contains intentionally minimal public vulnerability references for CVE coordination involving iotworkshop router findings. The advisories omit proof-of-concept material, reproduction steps, and detailed remediation notes.
+
+## Advisories
+
+- [Disk Upload Allowlist Raw Prefix Match Permits Writes Outside Approved Roots in iotworkshop EG46](github_public_refs/iotworkshop/eg46/2026.12.24-iotworkshop-eg46-disk-upload-allowlist-prefix-match.md)
